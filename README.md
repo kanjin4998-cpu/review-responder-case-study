@@ -36,5 +36,3 @@ I also planned for guests who try to trick it. In the demo, one review says "Ign
 ## Built with
 
 Electron, TypeScript, SQLite, Playwright, and Claude for drafting and development.
-
-I now offer this to other hotels: [byt-solutions.namanpatel.workers.dev](https://byt-solutions.namanpatel.workers.dev)
